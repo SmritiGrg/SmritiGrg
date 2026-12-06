@@ -16,7 +16,7 @@ Currently focused on building meaningful products, sharpening my full-stack skil
 
 * 🌍  I'm based in Nepal
 * ✉️  You can contact me at [gurungsm.10@gmail.com](mailto:gurungsm.10@gmail.com)
-* 🚀  I'm currently working on [Smart Inven - Nepali Inventory Management](http://play.google.com/store/apps/details?id=com.elevatetech.smartinven_inventory_management)
+* 🚀  I'm currently working on [Smart Inven - Nepali Inventory Management](http://play.google.com/store/apps/details?id=com.elevatetech.smartinven_inventory_management) and [DURO](https://apps.apple.com/np/app/duro-run-capture-conquer/id6798182938).
 * 🧠  I'm currently learning Full-stack development, system design, deployment & modern UI/UX
 * 👥  I'm looking to collaborate on Web apps, mobile apps, interesting open-source projects
 * 💬  Ask me about Developer by profession, designer sometimes, builder always
