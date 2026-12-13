@@ -3,6 +3,7 @@ Hi 👋 My name is Smriti Gurung
 
 Web, App Developer and Designer
 -------------------------------
+🌐 **Portfolio:** [www.smritigrg.com.np](https://www.smritigrg.com.np/)
 
 I'm a passionate Web & App Developer and Designer who enjoys turning ideas into practical, user-friendly digital products. I work across both frontend and backend development, with experience building mobile apps, web applications, APIs, dashboards, and complete business solutions.
 
